@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-B3K2TuZy.js";import{f as t}from"./chunk-6CSD65Y2-1xMRZv65.js";var n=(0,e(t(),1).createContext)({user:null,loading:!0});export{n as t};

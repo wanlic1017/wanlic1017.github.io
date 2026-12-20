@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-B3K2TuZy.js";import{f as t}from"./chunk-6CSD65Y2-1xMRZv65.js";import{i as n}from"./index-D4ryw4Sd.js";var r=e(t(),1);function i(){let e=(0,r.useContext)(n);if(!e)throw Error(`useLanguage must be used within LanguageProvider`);return e}export{i as t};
