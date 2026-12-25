@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Stale Ticket Nudger for Jira</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#172b4d}h1{font-size:28px}h2{font-size:20px;margin-top:28px}code{background:#f4f5f7;padding:1px 5px;border-radius:3px}</style>
+</head><body>
+<h1>Stale Ticket Nudger for Jira — Support &amp; Setup</h1>
+<p><em>Contact: wanlic1017@gmail.com</em></p>
+<p><em>Response time: within 2 business days (NZ time).</em></p>
+<h2>What it does</h2>
+<p>Once a day the app scans open issues and posts a polite reminder comment on</p>
+<p>issues that have had <strong>no status change and no human comment</strong> for the</p>
+<p>configured number of days (default 14). Editing labels or fields does not</p>
+<p>count as activity, so tidying a zombie ticket cannot hide it. A stronger</p>
+<p>reminder follows at 30 days. The same issue is never nudged more than once</p>
+<p>per cooldown period (default 7 days), and the app&#x27;s own reminder comments</p>
+<p>never reset the clock.</p>
+<h2>Setup</h2>
+<li>Install from the Atlassian Marketplace and approve the permissions.</li>
+<li>Open <strong>Jira settings → Apps → Stale Ticket Nudger</strong> to adjust:</li>
+<li>quiet days before the first nudge (default 14),</li>
+<li>quiet days before the escalation nudge (default 30),</li>
+<li>minimum days between nudges on the same issue (default 7),</li>
+<li>maximum issues scanned per day, oldest first (default 1000),</li>
+<li>whether unassigned stale issues nudge the reporter (default on).</li>
+<li>That&#x27;s it — the first scan runs within a day of installation.</li>
+<h2>Opting an issue out</h2>
+<p>Add the <code>stale-exempt</code> label (or <code>on-hold</code>). Done/Closed/Resolved issues are</p>
+<p>never nudged. The app never changes status or closes issues.</p>
+<h2>FAQ</h2>
+<p><strong>Why was this issue nudged even though I edited it yesterday?</strong></p>
+<p>Only status changes and comments count as activity. Label/field edits are</p>
+<p>ignored on purpose — comment or move the issue to reset the clock.</p>
+<p><strong>Why wasn&#x27;t an old issue nudged?</strong></p>
+<p>Check for the <code>stale-exempt</code>/<code>on-hold</code> label, a Done-category status, an</p>
+<p>inactive licence, or the daily scan cap on very large sites (raise it in</p>
+<p>settings; oldest issues are scanned first).</p>
+<p><strong>Does any data leave our Jira site?</strong></p>
+<p>No. The app runs on Atlassian Forge, stores only its settings and</p>
+<p>last-nudge timestamps, and makes no external calls. See the privacy policy.</p>
+<hr><p><small>Stale Ticket Nudger for Jira · Kiwi Tiles Studio · <a href="mailto:wanlic1017@gmail.com">wanlic1017@gmail.com</a></small></p>
+</body></html>
